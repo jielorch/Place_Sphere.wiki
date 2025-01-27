@@ -5,3 +5,5 @@ Usage:
 
 * When requesting a list of countries with subregion filtered by region, include the word "region" at the end of your text.
 <br/>Example: "Give me list of countries in Asia region"
+
+Note: The endpoint has limited requests to ensure optimal performance.
